@@ -23,7 +23,7 @@
 8. [Netwerkarchitectuur en behoud van IP](#8-netwerkarchitectuur-en-behoud-van-ip)
 9. [Architectuur voor migratie (MTV warm migration)](#9-architectuur-voor-migratie-mtv-warm-migration)
 10. [Beschikbaarheid: HA binnen DC, DR tussen DC's](#10-beschikbaarheid-ha-binnen-dc-dr-tussen-dcs)
-11. [Gedeelde diensten en firewallflows](#11-gedeelde-diensten-en-firewallflows)
+11. [External services en firewallflows](#11-external-services-en-firewallflows)
 12. [Security & operations](#12-security--operations)
 13. [Aanpak van de POC, testcases en succescriteria](#13-aanpak-van-de-poc-testcases-en-succescriteria)
 14. [Hardware en licenties (indicatie BOM)](#14-hardware-en-licenties-indicatie-bom)
@@ -728,7 +728,7 @@ Backup van VM's en volumes doen we met **OADP** (*OpenShift API for Data Protect
 
 ---
 
-## 11. Gedeelde diensten en firewallflows
+## 11. External services en firewallflows
 
 ### 11.1 Overzicht (in de stijl van de bestaande LLD)
 
