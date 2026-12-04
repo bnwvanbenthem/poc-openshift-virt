@@ -711,7 +711,7 @@ Backup van VM's en volumes doen we met **OADP** (*OpenShift API for Data Protect
 | Laag | Tool | Wat | Herstel |
 |---|---|---|---|
 | VM en volume | **OADP** (Velero + plugins `kubevirt`, `csi`, `openshift`) | VM definitie (`VirtualMachine`, `DataVolume`, PVC's, NAD-referenties) + inhoud van de disks via CSI snapshot en Data Mover (Kopia) naar Cloudian (S3) | Volledige VM, losse disk (PVC), naar dezelfde of een andere namespace, of naar het DR cluster |
-| Bestanden en databases in de VM | **Commvault** in-guest agents (bestaand) | Bestanden, SQL Server, Oracle, etc. applicatieconsistent | Bestand, database, point-in-time (logs) |
+| Bestanden en databases in de VM | **Commvault** in-guest agents (bestaand) | Bestanden, SQL Server, PostgreSQL, etc. applicatieconsistent | Bestand, database, point-in-time (logs) |
 | Platform/config | Git (GitOps) + ACM backup op de hub | Clusters, policies, netwerken, MTV plannen | Opnieuw uitrollen vanuit Git |
 
 **Ontwerpkeuzes OADP**
