@@ -836,10 +836,12 @@ gantt
     title POC OpenShift Virtualization · indicatieve planning
     dateFormat  YYYY-MM-DD
     axisFormat  %d-%m
+    %% Kerstvakantie 21-12 t/m 03-01: geen werkzaamheden
+    excludes    2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01, 2027-01-02, 2027-01-03
     section Fase 0 · Voorbereiding
-    Hardware, racking, bekabeling, zoning      :f0a, 2027-01-11, 15d
-    Netwerk (VLAN's, trunks, OOB, firewall)    :f0b, 2027-01-11, 15d
-    Hub · CIM, BMO, SiteConfig, TALM           :f0c, 2027-01-18, 10d
+    Hardware, racking, bekabeling, zoning      :f0a, 2026-12-07, 15d
+    Netwerk (VLAN's, trunks, OOB, firewall)    :f0b, 2026-12-07, 15d
+    Hub · CIM, BMO, SiteConfig, TALM           :f0c, 2026-12-14, 10d
     section Fase 1 · NLASD2 bouwblokken
     ZTP ovehci01 + ODF                         :f1a, after f0a f0c, 5d
     ZTP ovesan01 + IBM CSI                     :f1b, after f0a f0c, 5d
@@ -854,6 +856,8 @@ gantt
     section Fase 4 · Afronding
     Rapportage, go/no-go advies                :f4, after f3b, 5d
 ```
+
+> Fase 0 start in de week van 7 december 2026. De kerstvakantie (21 december 2026 t/m 3 januari 2027) is uit de planning gehaald: in die twee weken staan geen werkzaamheden gepland en lopende taken schuiven automatisch op.
 
 ### 13.2 Testcases
 
